@@ -1,1 +1,1 @@
-{"encoding":"base64","notes":"ライブラリの写真表示をさらに堅牢化しました。保存フォルダの実ファイルを基準に表示し、画像データでないファイルは「画像破損」と表示して「再保存」で取り直せます。長いパスの画像も短いキャッシュ経由で表示します","url":"https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64","version":"0.1.6"}
+{"encoding":"base64","notes":"ZIP/CBZを自動で展開するようにしました。保存時とライブラリ表示時に「<ZIP名>_extracted」フォルダへ展開し、中の画像・動画が通常の写真として常時表示されます（元のZIPも残ります）","url":"https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64","version":"0.1.7"}
