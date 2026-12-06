@@ -1,6 +1,6 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64",
   "encoding": "base64",
-  "notes": "ダウンロードを強化しました（制限時の待機・再試行、途中再開、期限切れURLの自動更新）。投稿本文のZIPリンクも保存します。接続テストボタンを追加しました"
+  "notes": "直接ダウンロードがブロックされる環境向けに、Pawchiveページ経由の取得へ自動で切り替えるようにしました。接続テストが3方式の切り分け表示になりました"
 }
