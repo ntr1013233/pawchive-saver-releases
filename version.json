@@ -1,1 +1,1 @@
-{"encoding":"base64","notes":"Pawchiveウィンドウが開かない不具合と、アプリを閉じたあと再起動できない不具合を修正しました","url":"https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64","version":"0.1.4"}
+{"encoding":"base64","notes":"ライブラリでZIPの中身を見られるようにしました（ZIPだけの投稿は中身の最初の画像がカバー写真になり、詳細画面から画像・動画を一覧・拡大表示できます）。ライブラリの写真表示も堅牢化しました","url":"https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64","version":"0.1.5"}
