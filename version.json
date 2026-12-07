@@ -1,1 +1,1 @@
-{"version": "0.1.11", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリー生成を追加しました。NAS同期のたびにNASフォルダへスマホ用ギャラリー（index.html）を自動生成し、NASのWebサーバー経由でスマホのブラウザから投稿を閲覧できます。"}
+{"version": "0.1.12", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリーの拡大表示で、画像をタップすると全画面表示になるようにしました。本文が隠れて画像が画面いっぱいに表示され、もう一度タップすると戻ります。全画面中もページ送りが使えます。"}
