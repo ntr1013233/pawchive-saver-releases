@@ -1,1 +1,1 @@
-{"version":"0.1.8","url":"https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64","encoding":"base64","notes":"「取得したデータが画像ではありません」で失敗するケースを修正しました。取得データが不正な場合は次の取得方式で取り直し、ファイル名と中身の形式が違う場合（.png名でZIPなど）は実際の形式に合わせて保存します。失敗時のメッセージに届いたデータの先頭を表示するようになりました。"}
+{"version": "0.1.9", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "Pawchive側に原寸がなくプレビューだけの添付ファイルで保存が失敗し続ける問題を修正しました。そのようなファイルはサイトのプレビュー画像を保存します。保存用URLが無いファイルで取得が空回りする問題も修正しました。"}
