@@ -1,1 +1,1 @@
-{"encoding":"base64","notes":"ZIP/CBZを自動で展開するようにしました。保存時とライブラリ表示時に「<ZIP名>_extracted」フォルダへ展開し、中の画像・動画が通常の写真として常時表示されます（元のZIPも残ります）","url":"https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64","version":"0.1.7"}
+{"version":"0.1.8","url":"https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64","encoding":"base64","notes":"「取得したデータが画像ではありません」で失敗するケースを修正しました。取得データが不正な場合は次の取得方式で取り直し、ファイル名と中身の形式が違う場合（.png名でZIPなど）は実際の形式に合わせて保存します。失敗時のメッセージに届いたデータの先頭を表示するようになりました。"}
