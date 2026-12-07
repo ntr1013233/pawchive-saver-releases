@@ -1,1 +1,1 @@
-{"version": "0.1.10", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "操作画面に「既存投稿の画像を再ダウンロード」ボタンを追加しました。保存済みの投稿を調べ、画像などの不足・破損・失敗分だけをまとめて再ダウンロードします（正常なファイルは取り直しません）。"}
+{"version": "0.1.11", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "NASギャラリー生成を追加しました。NAS同期のたびにNASフォルダへスマホ用ギャラリー（index.html）を自動生成し、NASのWebサーバー経由でスマホのブラウザから投稿を閲覧できます。"}
