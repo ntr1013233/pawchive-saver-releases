@@ -1,1 +1,1 @@
-{"version": "0.1.9", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "Pawchive側に原寸がなくプレビューだけの添付ファイルで保存が失敗し続ける問題を修正しました。そのようなファイルはサイトのプレビュー画像を保存します。保存用URLが無いファイルで取得が空回りする問題も修正しました。"}
+{"version": "0.1.10", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "操作画面に「既存投稿の画像を再ダウンロード」ボタンを追加しました。保存済みの投稿を調べ、画像などの不足・破損・失敗分だけをまとめて再ダウンロードします（正常なファイルは取り直しません）。"}
