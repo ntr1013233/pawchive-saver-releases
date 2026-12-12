@@ -1,1 +1,6 @@
-{"version": "0.1.13", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "軽量化しました。ライブラリのスキャン結果をキャッシュして2回目以降の表示・再読み込みを高速化し、スキャンやサムネイル生成が画面操作を止めにくくしました。ライブラリ表示は一度に240件（サムネイル表示は300件）まで描画し、「もっと表示」で追加表示します。起動時のNAS確認・NAS同期・NASギャラリー生成・ダウンロード中の進捗表示も軽くなっています。"}
+{
+  "version": "0.1.14",
+  "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64",
+  "encoding": "base64",
+  "notes": "ライブラリの初期表示を高速化しました。前回表示した内容を保存しておき、開いた瞬間にまず表示してから裏側で最新状態に更新します（スクロール位置は保持されます）。起動直後にライブラリ画面を裏で用意しておくので初回表示も速くなりました。また、Pawchive閲覧画面で保存済みの投稿に「保存済み ✓」バッジを表示するようにしました（投稿カードと投稿ページ。保存完了でその場でバッジが付きます）。"
+}
