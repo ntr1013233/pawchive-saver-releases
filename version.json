@@ -1,6 +1,1 @@
-{
-  "version": "0.1.18",
-  "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64",
-  "encoding": "base64",
-  "notes": "白い画面からの自動復旧で、見ていたページとスクロール位置に戻るようになりました。これまではトップページに戻ったり、ページ先頭に戻ったりしていました。Ctrl+R / F5 の手動再読み込みでもスクロール位置を保持します。あわせて、重いページで誤って自動再読み込みしないよう「応答なし」の判定を15秒から30秒に緩めました。"
-}
+{"version": "0.1.19", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "ウォッチリストの人数制限（100人まで）をなくしました。何人でも追加できます。"}
