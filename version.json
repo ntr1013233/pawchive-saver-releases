@@ -1,1 +1,1 @@
-{"version": "0.1.20", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "ウォッチリスト100人超え分が起動時に消える不具合を修正しました。再起動後も残ります。"}
+{"version": "0.1.21", "url": "https://raw.githubusercontent.com/ntr1013233/pawchive-saver-releases/main/pawchive-saver-update.zip.b64", "encoding": "base64", "notes": "NASへの安全移行ボタンを追加しました。PC側データをNASと全ファイル照合し、足りない分をコピーしてからPC側をゴミ箱へ移動してNAS直接保存に切り替えます。照合に失敗したらPC側は消しません。"}
